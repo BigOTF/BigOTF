@@ -1,49 +1,32 @@
-# 👋 Hi, I'm Olamide Olorunfemi
+Full Stack Developer
 
-Frontend Developer based in Lagos, Nigeria — specializing in **React**, **Next.js**, and **TypeScript**, with a strong focus on **Web3** interfaces. I'm now growing into full-stack and **AI engineering**, building backends with **Express** and **Python** and LLM apps with **LangChain**.
+I'm a full stack developer based in Lagos, Nigeria. I build the interface people use and the backend behind it: marketplace and dashboard frontends in React and Next.js, Web3 wallet and signing flows, and Python and Express APIs with AI features on top.
 
----
+I care about speed and clarity. I've cut page load times by more than half by fixing image delivery, moved codebases from JavaScript to TypeScript, and added accessibility to new pages. On the AI side, I build retrieval-based assistants that answer from a user's own documents, cite their sources, and keep each user's data separate.
 
-## 🚀 What I Work On
+I'm self-taught. I learned to code while studying Quantity Surveying, and I keep getting better by building and shipping real projects. I'm open to remote full-stack, frontend, and AI engineering roles.
 
-- **Web3 Frontend** — wallet connections, on-chain transaction flows, DeFi dashboards, dApp UIs
-- **General Frontend** — responsive web apps, dashboards, marketplace and consumer-facing products
-- **Motion & UI Craft** — scroll animations, interactive landing pages, polished component libraries
-- **Backend & AI** — REST APIs with Express, RAG pipelines with LangChain, FastAPI services
+Skills
 
-## 🧠 Currently Learning
+Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Framer Motion, GSAP, responsive and accessible UI
 
-- 📚 **AI Agents** — tools, memory, and multi-step reasoning with LangChain and LangGraph
-- 🔎 **RAG** — embeddings, vector databases, and retrieval pipelines
+Web3: wagmi, viem, Reown AppKit, wallet connection, EIP-712 signing, ERC-20 flows, cross-chain transaction tracking
 
-## 🛠️ Tech Stack
+Backend and APIs: Node.js, Express, Python, FastAPI, REST API design, session authentication, NextAuth, input validation
 
-**Frontend & Web3**
+Data: PostgreSQL, MongoDB, SQLite, Supabase
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Ethereum](https://img.shields.io/badge/wagmi%20%2F%20viem-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+Applied AI: RAG pipelines, LangChain, LangGraph, embeddings, FAISS vector search, LLM APIs (Groq)
 
-**Backend & AI**
+Performance and quality: Lighthouse optimization, server-side rendering, accessibility, code review, technical documentation
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+Testing and tools: Playwright, Jest, Git, GitHub, Vercel, Render, Figma
 
-**Data**
+Selected work
+ValoopR: local marketplace with maps, real-time chat, and push notifications (Next.js, TypeScript, LangChain)
+Meritloom: resume tailoring tool that keeps your original profile intact (Next.js, FastAPI, PostgreSQL)
+Naira Ledger: turns Nigerian bank statements into a searchable spending history (Next.js, FastAPI, SQLite)
+Nigerian Tax Law API: RAG API that answers from the Nigeria Tax Act 2025 with sources (Express, FastAPI, LangChain, FAISS)
+Contact
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-## 📫 Reach Me
-
-- 💼 Portfolio: [olamidedev.vercel.app](https://olamidedev.vercel.app)
-- 🔗 LinkedIn: [olamide-olorunfemi](https://linkedin.com/in/olamide-olorunfemi-bb766b32a)
-- 🐙 GitHub: [@BigOTF](https://github.com/BigOTF)
+Portfolio · LinkedIn · Email
