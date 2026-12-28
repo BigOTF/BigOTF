@@ -1,32 +1,30 @@
-Full Stack Developer
+# Olamide Olorunfemi
 
-I'm a full stack developer based in Lagos, Nigeria. I build the interface people use and the backend behind it: marketplace and dashboard frontends in React and Next.js, Web3 wallet and signing flows, and Python and Express APIs with AI features on top.
+**Full-stack developer building AI applications and web products in Lagos, Nigeria.**
 
-I care about speed and clarity. I've cut page load times by more than half by fixing image delivery, moved codebases from JavaScript to TypeScript, and added accessibility to new pages. On the AI side, I build retrieval-based assistants that answer from a user's own documents, cite their sources, and keep each user's data separate.
+I build tools that help people find answers in their own data. With Naira Ledger, you can ask how much you spent on transport last month. With DOC_CHAT, you can trace an answer back to the page it came from.
 
-I'm self-taught. I learned to code while studying Quantity Surveying, and I keep getting better by building and shipping real projects. I'm open to remote full-stack, frontend, and AI engineering roles.
+I lead product and technical operations at [ValoopR](https://www.valoopr.xyz/), where I built the Next.js marketplace frontend, from map-based discovery to real-time messaging. Improving image delivery cut page load times by more than half.
 
-Skills
+I taught myself to code while studying Quantity Surveying at the Federal University of Technology Akure. I'm open to remote **full-stack, AI engineering and frontend roles**.
 
-Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Framer Motion, GSAP, responsive and accessible UI
+[Portfolio](https://olamide-portfolio-eight.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/olamide-olorunfemi-bb766b32a/) | [Email](mailto:olamideolorunfemi14@gmail.com)
 
-Web3: wagmi, viem, Reown AppKit, wallet connection, EIP-712 signing, ERC-20 flows, cross-chain transaction tracking
+## Selected projects
 
-Backend and APIs: Node.js, Express, Python, FastAPI, REST API design, session authentication, NextAuth, input validation
+| Project | What I built | Explore |
+| --- | --- | --- |
+| [Subtrack](https://github.com/BigOTF/subtrack) | A subscription planner that compares renewals and actual payments across currencies. | [Interactive demo](https://subtrack-tawny.vercel.app/#demo) |
+| [Naira Ledger](https://github.com/BigOTF/naira-ledger) | A statement analyzer that groups transactions and answers spending questions with read-only SQL. | [Try a sample](https://naira-ledger-i3cj.onrender.com/) |
+| [Meritloom](https://github.com/BigOTF/meritloom) | A resume editor that checks suggested changes against your original experience. | [Live app](https://meritloom.onrender.com/) |
+| [DOC_CHAT](https://github.com/BigOTF/DocChatLangchainAPI) | A document Q&A API with private file libraries, follow-up questions and page citations. | [API](https://docchatlangchainapi.onrender.com/) |
+| [Nigerian Tax Law API](https://github.com/BigOTF/langchainExpressTaxation) | A retrieval pipeline that finds passages in the Nigeria Tax Act 2025 and cites them in answers. | [API](https://langchainexpresstaxation-1.onrender.com/) |
+| [Skillmark](https://github.com/BigOTF/skillmark) | A team assessment platform for collecting evidence, reviewing skills and identifying gaps. | [Live app](https://www.skillmark.site/) |
 
-Data: PostgreSQL, MongoDB, SQLite, Supabase
+## Technologies
 
-Applied AI: RAG pipelines, LangChain, LangGraph, embeddings, FAISS vector search, LLM APIs (Groq)
-
-Performance and quality: Lighthouse optimization, server-side rendering, accessibility, code review, technical documentation
-
-Testing and tools: Playwright, Jest, Git, GitHub, Vercel, Render, Figma
-
-Selected work
-ValoopR: local marketplace with maps, real-time chat, and push notifications (Next.js, TypeScript, LangChain)
-Meritloom: resume tailoring tool that keeps your original profile intact (Next.js, FastAPI, PostgreSQL)
-Naira Ledger: turns Nigerian bank statements into a searchable spending history (Next.js, FastAPI, SQLite)
-Nigerian Tax Law API: RAG API that answers from the Nigeria Tax Act 2025 with sources (Express, FastAPI, LangChain, FAISS)
-Contact
-
-Portfolio · LinkedIn · Email
+- **Applied AI**: LangChain, LangGraph, retrieval-augmented generation (RAG), embeddings, FAISS
+- **Backend**: Python, FastAPI, Node.js, Express, REST APIs
+- **Frontend**: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Framer Motion, GSAP
+- **Data**: PostgreSQL, MongoDB, SQLite, Supabase
+- **Testing and delivery**: Playwright, Jest, Lighthouse, Git, Vercel, Render
